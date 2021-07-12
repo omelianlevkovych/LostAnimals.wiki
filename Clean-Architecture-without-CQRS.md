@@ -16,4 +16,4 @@ We still can divide our application by the source files and tests. The source co
 
 # Repositories on top UnitOfWork are not a good idea
 https://rob.conery.io/2014/03/04/repositories-and-unitofwork-are-not-a-good-idea/
-
+https://nhibernate.info/doc/patternsandpractices/nhibernate-and-the-unit-of-work-pattern
